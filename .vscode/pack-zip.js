@@ -79,7 +79,7 @@ export default async function packZip() {
       if (!/LICENSE.txt/.test(file)) {
         zip.file(join(root, file), readFileSync(join(folder, file)));
       }
-    });
+    });index.html 
 
   }
 
